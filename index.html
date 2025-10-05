@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List</title>
+    <script src="./src/CDN-TailwindCSS.js"></script>
+    <link rel="stylesheet" href="CSS/style.css" />
+    <script src="JAVASCRIPT/index.js" defer></script>
+</head>
+
+<body class="flex justify-center items-center bg-black">
+    <div class="container w-[100vw] h-[100vh] flex justify-center p-[10px] lg:items-center">
+        <div
+            class="w-[100%] h-[70%] rounded-[20px] flex flex-col justify-start overflow-hidden border-[2px] border-white lg:w-[50%]">
+            <h1 class="font-bold text-3xl pt-3 text-center dark:text-white">
+                <span class="text-blue-600">T</span>odo List
+            </h1>
+
+            <!-- Input Section Add and Delete-->
+            <div class="p-[20px] border-b-2">
+                <input type="text" placeholder="Enter a task..."
+                    class="text-black w-full h-[40px] text-[1.1rem] font-[600] p-[10px] rounded-[10px] border-2 border-orange-400 lg:h-[50px]"
+                    id="todoinput" />
+                <div class="flex justify-between mt-3">
+                    <button class="bg-red-600 w-[90px] font-bold rounded-[7px] p-[6px]" id="del">
+                        Del
+                    </button>
+                    <button class="bg-green-600 w-[90px] font-bold rounded-[7px] p-[6px]" id="add">
+                        Add
+                    </button>
+                </div>
+            </div>
+            <div id="todolist"
+                class="flex-1 overflow-y-scroll no-scrollbar lg:p-[40px] lg:text-2xl text-gray-400 text-justify p-[20px] text-[18px]">
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
